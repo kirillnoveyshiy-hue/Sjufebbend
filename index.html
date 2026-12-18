@@ -1,10 +1,106 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090b16"><meta name="description" content="Портфолио Кирилла — веб-разработка и адаптивные интерфейсы"><title>Кирилл — веб-разработчик</title><link rel="icon" href="images/mark.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><style>
-:root{color-scheme:dark;--bg:#090b16;--panel:#111629;--muted:#9aa2bd;--line:#ffffff18;--accent:#a78bfa;--blue:#65b9ff}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 8%,#33276b55,transparent 34%),var(--bg);color:#f6f5ff;font-family:Manrope,Arial,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}.header{height:78px;border-bottom:1px solid var(--line);display:flex;align-items:center}.nav{display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;font-size:20px;letter-spacing:-1px}.brand b{color:var(--accent)}.links{display:flex;gap:30px;color:#c1c5d7;font-size:13px}.links a:hover,.link:hover{color:var(--blue)}.hero{min-height:650px;display:grid;grid-template-columns:1.15fr .85fr;gap:55px;align-items:center;padding:85px 0}.eyebrow,.tag{color:#b8a8ff;font-size:11px;letter-spacing:1.7px;text-transform:uppercase}.eyebrow:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#72e5b3;margin:0 10px 1px 0;box-shadow:0 0 14px #72e5b3}.kicker{color:var(--muted);margin:22px 0 4px}.hero h1{font-size:clamp(42px,6vw,68px);line-height:1.08;letter-spacing:-3px;margin:8px 0 22px}.grad{background:linear-gradient(100deg,#b49bff,#6dbdff);color:transparent;background-clip:text}.lead{color:#aab1c9;max-width:560px;font-size:15px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0}.btn{padding:13px 19px;border-radius:9px;font-size:12px;font-weight:700;border:1px solid var(--line)}.primary{background:linear-gradient(110deg,#8265df,#4e8fe5);border:0}.secondary{background:#ffffff08}.meta{color:#7f89a8;font-size:11px}.visual{min-height:390px;display:grid;place-items:center;position:relative}.orb{position:absolute;width:300px;height:300px;border-radius:50%;background:linear-gradient(135deg,#8e69e8aa,#4b9be855);filter:blur(2px);box-shadow:0 0 100px #7356d866}.profile{position:relative;width:min(330px,90%);padding:32px;border:1px solid #ffffff30;border-radius:22px;background:linear-gradient(145deg,#202544ed,#111629ed);box-shadow:0 30px 80px #0008;text-align:center}.avatar{width:120px;height:120px;margin:12px auto 22px;border-radius:35px;background:radial-gradient(circle at 35% 25%,#d6c5ff,#7861d4 45%,#273c76 80%);display:grid;place-items:center;font-size:55px;font-weight:800;color:#fff;box-shadow:0 15px 40px #8065d755}.profile h2{margin:0;font-size:22px}.profile p{margin:3px;color:var(--muted);font-size:12px}.chips{display:flex;justify-content:center;gap:7px;flex-wrap:wrap;margin-top:22px}.chips span,.pill{padding:6px 10px;border-radius:30px;background:#ffffff0d;border:1px solid var(--line);font-size:10px;color:#c9c5e7}.section{padding:85px 0;border-top:1px solid var(--line)}.heading{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:35px}.heading h2{font-size:clamp(30px,4vw,43px);letter-spacing:-1.8px;margin:5px 0}.heading p{color:var(--muted);max-width:430px;font-size:13px}.about{display:grid;grid-template-columns:1fr 1fr;gap:65px}.about p{color:#b4bad0;font-size:13px}.panel,.project{background:linear-gradient(145deg,#151b31,#0e1222);border:1px solid var(--line);border-radius:16px;padding:25px}.skill{margin:19px 0}.skilltop{display:flex;justify-content:space-between;font-size:12px}.track{height:5px;background:#ffffff12;border-radius:9px;margin-top:8px;overflow:hidden}.track i{display:block;height:100%;background:linear-gradient(90deg,#9a7df4,#66b9ff);border-radius:9px}.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.project-art{height:155px;border-radius:10px;margin-bottom:20px;display:grid;place-items:center;font-size:31px;font-weight:800;letter-spacing:-2px}.art1{background:radial-gradient(circle at 70% 20%,#6e61b5,#1b2851)}.art2{background:radial-gradient(circle at 65% 35%,#f0d8b7,#8e6549);color:#30251f}.art3{background:linear-gradient(135deg,#d8dedb,#7d8d8a);color:#27302e}.project h3{font-size:17px;margin:5px 0}.project p{font-size:12px;color:var(--muted)}.note{font-size:11px;color:#858eaa;margin-top:22px}.process{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{padding:20px;border-top:1px solid var(--line)}.step strong{color:var(--accent);font-size:12px}.step h3{font-size:16px}.step p{font-size:12px;color:var(--muted)}.contact{display:grid;grid-template-columns:1fr 1fr;gap:50px}.contact p{color:#adb4ca;font-size:13px}.contact a{color:#b8a8ff}.contactbox{padding:25px;border:1px solid var(--line);border-radius:15px;background:#111629}.contactbox div{padding:12px 0;border-bottom:1px solid var(--line);font-size:13px}.footer{border-top:1px solid var(--line);padding:25px 0;color:#818aa6;font-size:11px}.footer .nav{gap:20px}@media(max-width:760px){.links{gap:13px;font-size:11px}.hero{grid-template-columns:1fr;padding:65px 0 35px;gap:10px}.visual{min-height:350px}.about,.contact{grid-template-columns:1fr;gap:25px}.projects{grid-template-columns:1fr}.project-art{height:130px}.heading{display:block}.process{grid-template-columns:1fr;gap:0}.hero h1{letter-spacing:-2px}}@media(max-width:420px){.links a:nth-child(2){display:none}.wrap{width:calc(100% - 32px)}}
-</style></head><body><header class="header"><div class="wrap nav"><a class="brand" href="#home">kirill<b>.dev</b></a><nav class="links"><a href="#about">Обо мне</a><a href="#projects">Проекты</a><a href="#contacts">Контакты ↗</a></nav></div></header>
-<main id="home"><section class="wrap hero"><div><div class="eyebrow">Открыт к интересным проектам</div><p class="kicker">Привет! Меня зовут Кирилл</p><h1>Создаю сайты,<br>которые <span class="grad">работают</span><br>на ваш результат.</h1><p class="lead">Начинающий веб-разработчик. Превращаю идеи в понятные, быстрые и удобные цифровые продукты — от первого наброска до готового интерфейса.</p><div class="actions"><a class="btn primary" href="#projects">Смотреть проекты ↗</a><a class="btn secondary" href="#contacts">Связаться со мной</a></div><div class="meta">HTML · CSS · JavaScript　 /　 Адаптивная разработка</div></div><div class="visual"><div class="orb"></div><div class="profile"><div class="tag">developer.profile</div><div class="avatar">K.</div><h2>Кирилл</h2><p>Frontend developer</p><div class="chips"><span>Clean code</span><span>UI / UX</span><span>Responsive</span></div></div></div></section>
-<section class="section" id="about"><div class="wrap"><div class="heading"><div><div class="tag">01 — ЗНАКОМСТВО</div><h2>Немного <span class="grad">обо мне</span></h2></div><p>Мне нравится соединять логику разработки с вниманием к деталям интерфейса.</p></div><div class="about"><div><p>Я Кирилл, начинающий веб-разработчик. Мне интересно создавать цифровые решения, которыми действительно удобно пользоваться. В работе уделяю внимание не только внешнему виду страницы, но и её структуре, скорости загрузки и поведению на разных устройствах.</p><p>Каждый проект — возможность разобраться в задаче, продумать сценарии пользователя и аккуратно реализовать их с помощью веб-технологий. Я постоянно практикуюсь, изучаю новые инструменты и стараюсь делать следующий проект лучше предыдущего.</p><p><b>Направление:</b> 12.03.01 Приборостроение<br><b>Подразделение:</b> Первый институт</p></div><div class="panel"><div class="tag">Мой инструментарий</div><div class="skill"><div class="skilltop"><b>HTML5</b><span>Семантическая разметка</span></div><div class="track"><i style="width:90%"></i></div></div><div class="skill"><div class="skilltop"><b>CSS3</b><span>Сетка и адаптивность</span></div><div class="track"><i style="width:85%"></i></div></div><div class="skill"><div class="skilltop"><b>JavaScript</b><span>Интерактивность</span></div><div class="track"><i style="width:72%"></i></div></div><div class="skill"><div class="skilltop"><b>Git</b><span>Контроль версий</span></div><div class="track"><i style="width:65%"></i></div></div><p class="note">Шкалы отражают текущую самооценку навыков.</p></div></div></div></section>
-<section class="section" id="projects"><div class="wrap"><div class="heading"><div><div class="tag">02 — ИЗБРАННОЕ</div><h2>Проекты и <span class="grad">практика</span></h2></div><p>Концепты интерфейсов, демонстрирующие подход к структуре, визуалу и пользовательскому сценарию.</p></div><div class="projects"><article class="project"><div class="project-art art1">Analytics</div><div class="tag">WEB APP · UI</div><h3>Analytics Dashboard</h3><p>Концепция панели аналитики с карточками показателей и наглядным графиком.</p><div class="chips"><span>HTML</span><span>CSS Grid</span></div></article><article class="project"><div class="project-art art2">slow morning.</div><div class="tag">LANDING PAGE</div><h3>Slow Morning</h3><p>Лендинг небольшой кофейни с акцентом на атмосферу бренда.</p><div class="chips"><span>Responsive</span><span>Typography</span></div></article><article class="project"><div class="project-art art3">FORM / OBJECTS</div><div class="tag">E-COMMERCE</div><h3>Form Objects</h3><p>Визуальная концепция каталога предметов интерьера.</p><div class="chips"><span>Flexbox</span><span>CSS</span></div></article></div><p class="note">✳ Это демонстрационные концепты для учебного портфолио, а не заявленные коммерческие заказы.</p></div></section>
-<section class="section"><div class="wrap"><div class="heading"><div><div class="tag">03 — ПОДХОД</div><h2>От идеи до <span class="grad">результата</span></h2></div><p>Стараюсь, чтобы каждый этап разработки был понятным и прозрачным.</p></div><div class="process"><div class="step"><strong>01</strong><h3>Погружение</h3><p>Разбираюсь в задаче, аудитории и целях будущего сайта.</p></div><div class="step"><strong>02</strong><h3>Проектирование</h3><p>Продумываю структуру, визуальную иерархию и сценарии.</p></div><div class="step"><strong>03</strong><h3>Разработка</h3><p>Создаю адаптивный интерфейс и проверяю его на разных экранах.</p></div></div></div></section>
-<section class="section" id="contacts"><div class="wrap"><div class="heading"><div><div class="tag">04 — НА СВЯЗИ</div><h2>Давайте <span class="grad">обсудим</span></h2></div><p>Есть идея или задача? Напишите мне удобным способом.</p></div><div class="contact"><div><p>Открыт к учебным задачам, практике и интересным предложениям по веб-разработке.</p><p>Телефон: <a href="tel:+79969363671">+7 (996) 936-36-71</a></p><p>Email: <a href="mailto:kirill.dev@example.com">kirill.dev@example.com</a> <span class="note">(демонстрационный адрес — замените на свой)</span></p></div><div class="contactbox"><div>Телефон　 <a href="tel:+79969363671">+7 (996) 936-36-71 ↗</a></div><div>GitHub　 <a href="https://github.com/kirillnoveyshiy-hue" target="_blank" rel="noopener">github.com/kirillnoveyshiy-hue ↗</a></div><div>Почта　 <a href="mailto:kirill.dev@example.com">kirill.dev@example.com ↗</a></div></div></div></div></section></main>
-<footer class="footer"><div class="wrap nav"><span>© <span id="year"></span> Кирилл · Портфолио</span><span>Сделано с вниманием к деталям</span></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script></body></html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Небольшая личная страница Кирилла.">
+  <title>Кирилл — личная страница</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f5f5f5;
+      color: #292929;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+    header {
+      background: #fff;
+      border-bottom: 1px solid #e5e5e5;
+    }
+    .container {
+      width: min(820px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 64px;
+      gap: 16px;
+    }
+    nav a { color: #444; text-decoration: none; margin-left: 16px; }
+    nav a:hover, a:hover { text-decoration: underline; }
+    .logo { font-weight: bold; font-size: 18px; }
+    main { padding: 48px 0; }
+    section {
+      background: #fff;
+      padding: 26px;
+      margin-bottom: 20px;
+      border: 1px solid #e7e7e7;
+      border-radius: 8px;
+    }
+    h1 { font-size: 34px; margin: 0 0 8px; }
+    h2 { font-size: 22px; margin: 0 0 12px; }
+    p { margin: 8px 0; }
+    .muted { color: #666; }
+    ul { padding-left: 22px; margin-bottom: 0; }
+    a { color: #245b9e; }
+    footer { color: #777; text-align: center; padding: 10px 0 30px; font-size: 14px; }
+    @media (max-width: 520px) {
+      nav { align-items: flex-start; flex-direction: column; padding: 14px 0; }
+      nav a { margin: 0 14px 0 0; }
+      main { padding: 24px 0; }
+      section { padding: 20px; }
+      h1 { font-size: 29px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">Кирилл</div>
+        <div>
+          <a href="#about">Обо мне</a>
+          <a href="#study">Учёба</a>
+          <a href="#contacts">Контакты</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h1>Привет! Я Кирилл</h1>
+      <p class="muted">Это моя небольшая личная страница.</p>
+      <p>Я студент и пока только начинаю знакомиться с программированием и созданием сайтов. Здесь я буду рассказывать немного о себе и о том, чему учусь.</p>
+    </section>
+
+    <section id="about">
+      <h2>Обо мне</h2>
+      <p>Мне интересно узнавать, как устроены сайты и компьютерные технологии. Сейчас я учусь новому, пробую разные инструменты и постепенно набираюсь опыта.</p>
+    </section>
+
+    <section id="study">
+      <h2>Учёба</h2>
+      <p><strong>Направление:</strong> 12.03.01 Приборостроение</p>
+      <p><strong>Подразделение:</strong> Первый институт</p>
+      <p>Пока мой главный проект — учёба и первые самостоятельные попытки разобраться в создании сайтов.</p>
+    </section>
+
+    <section id="contacts">
+      <h2>Контакты</h2>
+      <p>Телефон: <a href="tel:+79969363671">+7 (996) 936-36-71</a></p>
+      <p>GitHub: <a href="https://github.com/kirillnoveyshiy-hue" target="_blank" rel="noopener">github.com/kirillnoveyshiy-hue</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <span id="year"></span> Кирилл</div>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
